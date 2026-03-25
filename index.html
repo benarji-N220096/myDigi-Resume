@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Benarji - Java Full Stack Developer Portfolio">
+
+    <title>Benarji | Java Full Stack Developer</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-light text-dark">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Benarji<span class="text-primary">.dev</span></a>
+
+        <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#navBar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navBar">
+            <ul class="navbar-nav ms-auto fw-semibold">
+                <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary rounded-pill px-4 ms-lg-3 mt-3 mt-lg-0 shadow-sm">Get in Touch</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero-section d-flex align-items-center bg-dark text-white text-center position-relative overflow-hidden" style="min-height: 80vh;">
+    <div class="position-absolute top-0 start-0 w-100 h-100 hero-overlay" style="background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,40,100,0.8)); z-index: 1;"></div>
+    <img src="images/1_new.png" class="position-absolute w-100 h-100 object-fit-cover opacity-50" style="z-index: 0" alt="Hero Background">
+    
+    <div class="container position-relative" style="z-index: 2;">
+        <span class="badge bg-primary px-3 py-2 rounded-pill mb-3 fs-6">Available for Hire</span>
+        <h1 class="display-3 fw-bold mb-3">Hi, I'm <span class="text-primary">Benarji</span></h1>
+        <p class="lead fw-light mb-5 fs-4">A Passionate Java Full Stack Developer & Problem Solver.</p>
+
+        <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-5 shadow me-3 mb-3">
+            View My Work <i class="bi bi-arrow-down-circle ms-2"></i>
+        </a>
+        <button class="btn btn-outline-light btn-lg rounded-pill px-5 mb-3" data-bs-toggle="modal" data-bs-target="#hireModal">
+            <i class="bi bi-briefcase me-2"></i> Hire Me
+        </button>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="container py-5 mt-5">
+    <div class="row align-items-center gy-5">
+        <div class="col-12 col-lg-5 text-center position-relative">
+            <div class="profile-img-container mx-auto rounded-circle p-2 bg-white shadow-lg" style="width: 320px; height: 320px;">
+                <img src="images/profile_new.png" class="img-fluid rounded-circle w-100 h-100 object-fit-cover" alt="Benarji Profile">
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-7">
+            <h6 class="text-primary text-uppercase fw-bold tracking-wider mb-2">About Me</h6>
+            <h2 class="display-5 fw-bold mb-4">Crafting robust solutions with Java & Spring Boot</h2>
+            <p class="text-muted fs-5 mb-4">I am a passionate Java developer with a strong foundation in Data Structures and Algorithms. I specialize in building scalable backend systems and seamless user experiences.</p>
+
+            <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="badge bg-light text-dark border px-3 py-2 rounded-pill shadow-sm"><i class="bi bi-cup-hot text-danger me-1"></i> Java</span>
+                <span class="badge bg-light text-dark border px-3 py-2 rounded-pill shadow-sm"><i class="bi bi-rocket text-success me-1"></i> Spring Boot</span>
+                <span class="badge bg-light text-dark border px-3 py-2 rounded-pill shadow-sm"><i class="bi bi-layout-text-window text-primary me-1"></i> Bootstrap 5</span>
+                <span class="badge bg-light text-dark border px-3 py-2 rounded-pill shadow-sm"><i class="bi bi-database text-warning me-1"></i> MySQL</span>
+            </div>
+            
+            <a href="#contact" class="text-decoration-none fw-bold text-primary">Let's Connect <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="bg-white py-5">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h6 class="text-primary text-uppercase fw-bold">My Expertise</h6>
+            <h2 class="fw-bold display-6">Technical Skills</h2>
+        </div>
+
+        <div class="row g-4 max-w-4xl mx-auto">
+            <div class="col-md-6">
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span class="fw-bold">Java Programming</span>
+                        <span class="text-primary fw-bold">85%</span>
+                    </div>
+                    <div class="progress rounded-pill shadow-sm" style="height: 10px;">
+                        <div class="progress-bar bg-primary rounded-pill progress-animation" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span class="fw-bold">Frontend (HTML, CSS, JS)</span>
+                        <span class="text-info fw-bold">75%</span>
+                    </div>
+                    <div class="progress rounded-pill shadow-sm" style="height: 10px;">
+                        <div class="progress-bar bg-info rounded-pill progress-animation" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span class="fw-bold">Spring Boot</span>
+                        <span class="text-success fw-bold">70%</span>
+                    </div>
+                    <div class="progress rounded-pill shadow-sm" style="height: 10px;">
+                        <div class="progress-bar bg-success rounded-pill progress-animation" style="width: 70%"></div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span class="fw-bold">Database & SQL</span>
+                        <span class="text-warning fw-bold">80%</span>
+                    </div>
+                    <div class="progress rounded-pill shadow-sm" style="height: 10px;">
+                        <div class="progress-bar bg-warning rounded-pill progress-animation" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="container py-5 mt-4">
+    <div class="text-center mb-5">
+        <h6 class="text-primary text-uppercase fw-bold">Portfolio</h6>
+        <h2 class="fw-bold display-6">Featured Projects</h2>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+        <!-- Project Card 1 -->
+        <div class="col-12 col-md-6 col-lg-5">
+            <div class="card h-100 border-0 shadow project-card scale-transition rounded-4 overflow-hidden">
+                <img src="images/project_new.png" class="card-img-top object-fit-cover" alt="Placement Portal" style="height: 240px;">
+
+                <div class="card-body p-4 position-relative bg-white">
+                    <span class="badge bg-primary text-white position-absolute top-0 end-0 m-3 shadow-sm">Web App</span>
+                    <h4 class="card-title fw-bold mt-2">Placement Portal</h4>
+                    <p class="card-text text-muted">A comprehensive web application for managing campus placements, bridging the gap between students, colleges, and companies.</p>
+
+                    <button class="btn btn-outline-primary rounded-pill mt-3 w-100 fw-semibold"
+                            data-bs-toggle="modal"
+                            data-bs-target="#projectModal">
+                        View Details <i class="bi bi-box-arrow-up-right ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Gallery / Carousel Card -->
+        <div class="col-12 col-md-6 col-lg-5">
+            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden bg-dark text-white">
+                <div id="carouselExample" class="carousel slide h-100" data-bs-ride="carousel">
+                    <div class="carousel-inner h-100">
+                        <div class="carousel-item active h-100">
+                            <img src="images/1_new.png" class="d-block w-100 h-100 object-fit-cover opacity-75" alt="Gallery Image 1" style="min-height: 240px;">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>My Workspace</h5>
+                            </div>
+                        </div>
+                        <div class="carousel-item h-100">
+                            <img src="images/2.jpg" class="d-block w-100 h-100 object-fit-cover opacity-75" alt="Gallery Image 2" style="min-height: 240px;">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Code Analysis</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="bg-light py-5 border-top border-bottom">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h6 class="text-primary text-uppercase fw-bold">Academics</h6>
+            <h2 class="fw-bold display-6">Education Timeline</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm rounded-4 p-4">
+                    <div class="d-flex align-items-start mb-4 border-bottom pb-4">
+                        <div class="bg-primary text-white rounded p-3 me-4 text-center" style="min-width: 90px;">
+                            <span class="d-block fw-bold fs-5">2024</span>
+                            <small class="text-white-50">Grad.</small>
+                        </div>
+                        <div>
+                            <h4 class="fw-bold mb-1">Bachelor of Technology</h4>
+                            <p class="text-primary fw-semibold mb-2">Computer Science & Engineering</p>
+                            <p class="text-muted mb-0">Focused on software engineering principles, algorithms, and practical application development.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-sm btn-outline-secondary w-100" data-bs-toggle="collapse" data-bs-target="#extraInfo">
+                        Show More Info <i class="bi bi-chevron-down ms-1"></i>
+                    </button>
+
+                    <div id="extraInfo" class="collapse mt-3">
+                        <div class="alert alert-info border-0 rounded-3 text-center mb-0">
+                            <strong><i class="bi bi-heart-fill text-danger me-2"></i></strong> I love participating in coding contests and solving complex DSA problems!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="container py-5 mt-4 mb-5">
+    <div class="row align-items-center bg-white rounded-5 shadow overflow-hidden">
+        
+        <div class="col-lg-5 bg-primary text-white p-5 d-flex flex-column justify-content-center h-100" style="min-height: 500px;">
+            <h2 class="fw-bold display-6 mb-4">Let's Talk!</h2>
+            <p class="lead mb-5">I'm currently available for freelance work and full-time opportunities. Shoot me a message!</p>
+            
+            <div class="d-flex align-items-center mb-4">
+                <div class="bg-white text-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                    <i class="bi bi-envelope-fill fs-5"></i>
+                </div>
+                <div>
+                    <h6 class="mb-0 fw-bold">Email</h6>
+                    <span class="text-white-50">benarji@example.com</span>
+                </div>
+            </div>
+            
+            <div class="d-flex align-items-center">
+                <div class="bg-white text-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                    <i class="bi bi-geo-alt-fill fs-5"></i>
+                </div>
+                <div>
+                    <h6 class="mb-0 fw-bold">Location</h6>
+                    <span class="text-white-50">India</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-7 p-5">
+            <h3 class="fw-bold mb-4">Send Message</h3>
+            <form>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold text-muted small">Full Name</label>
+                        <input type="text" class="form-control form-control-lg bg-light border-0 px-4 rounded-3" placeholder="John Doe">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold text-muted small">Email Address</label>
+                        <input type="email" class="form-control form-control-lg bg-light border-0 px-4 rounded-3 is-valid" placeholder="john@example.com">
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label fw-semibold text-muted small">Role</label>
+                        <select class="form-select form-select-lg bg-light border-0 px-4 rounded-3">
+                            <option selected disabled>Select an inquiry type</option>
+                            <option value="1">Job Opportunity</option>
+                            <option value="2">Freelance Project</option>
+                            <option value="3">Just saying hi</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label fw-semibold text-muted small">Your Message</label>
+                        <textarea class="form-control form-control-lg bg-light border-0 px-4 py-3 rounded-3" rows="4" placeholder="How can I help you?"></textarea>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check mt-2">
+                            <input class="form-check-input" type="checkbox" id="termsCheck">
+                            <label class="form-check-label text-muted" for="termsCheck">
+                                I agree to the terms and conditions.
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-12 mt-4">
+                        <button class="btn btn-primary btn-lg w-100 rounded-pill shadow fw-bold">
+                            <i class="bi bi-send-fill me-2"></i> Send Message
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center py-5">
+    <div class="container">
+        <h3 class="fw-bold mb-3">Benarji<span class="text-primary">.dev</span></h3>
+        <p class="text-white-50 mb-4">Building standard digital experiences</p>
+        
+        <div class="d-flex justify-content-center gap-3 mb-4">
+            <a href="#" class="btn btn-outline-light rounded-circle shadow-sm" style="width:40px;height:40px;padding:6px;"><i class="bi bi-github"></i></a>
+            <a href="#" class="btn btn-outline-light rounded-circle shadow-sm" style="width:40px;height:40px;padding:6px;"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="btn btn-outline-light rounded-circle shadow-sm" style="width:40px;height:40px;padding:6px;"><i class="bi bi-twitter"></i></a>
+        </div>
+        
+        <p class="mb-0 text-white-50 small">&copy; 2024 Benarji. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- ================= MODALS ================= -->
+<!-- Project Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 rounded-4 shadow-lg">
+            <div class="modal-header border-bottom-0 pb-0 px-4 pt-4">
+                <h4 class="modal-title fw-bold">Placement Portal Details</h4>
+                <button type="button" class="btn-close bg-light rounded-circle p-2" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4 text-muted">
+                <img src="images/project_new.png" class="img-fluid rounded-3 mb-4 w-100 object-fit-cover" style="height: 300px;">
+                <p>This project is built using <strong>Java, Spring Boot, MySQL, and Bootstrap</strong>. It allows administrators to manage job listings and permits students to easily apply to various roles and track their application statuses.</p>
+                <h6 class="fw-bold text-dark mt-4">Key Features:</h6>
+                <ul>
+                    <li>Role-based access control (Admin, TPO, Student)</li>
+                    <li>Application tracking system</li>
+                    <li>Secure authentication & authorization</li>
+                    <li>Responsive UI with Bootstrap 5</li>
+                </ul>
+            </div>
+            <div class="modal-footer border-top-0 px-4 pb-4">
+                <button type="button" class="btn btn-light rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary rounded-pill px-4 shadow-sm"><i class="bi bi-github me-2"></i>View Source</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Hire Info Modal -->
+<div class="modal fade" id="hireModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow-lg p-3">
+            <div class="modal-header border-bottom-0">
+                <h5 class="modal-title fw-bold">Hire Me</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center py-4">
+                <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+                <h4 class="mt-3 fw-bold">Currently Available!</h4>
+                <p class="text-muted">I am open for full-time Full Stack Developer roles as well as freelance backend projects.</p>
+            </div>
+            <div class="modal-footer border-top-0 justify-content-center">
+                <a href="#contact" class="btn btn-primary rounded-pill px-5" onclick="document.querySelector('#hireModal .btn-close').click();">Contact Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Enable tooltip
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (el) {
+        return new bootstrap.Tooltip(el)
+    });
+</script>
+
+</body>
+</html>
